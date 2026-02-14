@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"> <title>Feliz Aniversário!</title> <!-- Favicon --> <link rel="icon" type="image/png" href="https://ae01.alicdn.com/kf/S69847c1f1b6246afa987dd8cd9d5635f7.jpg"> <!-- Importando a fonte Cooper Black --> <link href="https://fonts.cdnfonts.com/css/cooper-black" rel="stylesheet">
+  
+  <meta charset="UTF-8">
+  <title>Feliz Aniversário!</title>
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="https://ae01.alicdn.com/kf/S69847c1f1b6246afa987dd8cd9d5635f7.jpg">
+  <style>
+    body {
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+      text-align: center;
+      padding: 20px;
+      color: #333;
+      margin: 0;
+      background-image: url('https://ae01.alicdn.com/kf/S69847c1f1b6246afa987dd8cd9d5635f7.jpg');
+      background-size: 200px;
+      background-repeat: repeat;
+      background-position: center;
+      background-attachment: fixed;
+    }
+    h1 {
+      font-size: 2.2em;
+      margin-bottom: 20px;
+      text-shadow: 2px 2px #fff;
+    }
+    #mensagem-especial {
+      background: rgba(255, 243, 205, 0.9);
+      border: 2px solid #ffeeba;
+      padding: 20px;
+      margin: 20px auto;
+      max-width: 90%;
+      border-radius: 10px;
+      font-size: 1.1em;
+      color: #856404;
+      box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+    }
+    #mensagem-especial p {
+      margin: 5px 0;
+      font-weight: bold;
+      text-align: center;
+    }
+    #cronometro {
+      margin-top: 20px;
+      font-size: 1.3em;
+      font-weight: bold;
+      color: #d81b60;
+      background: rgba(255,255,255,0.9);
+      padding: 15px;
+      border-radius: 10px;
+      display: inline-block;
+      box-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+    }
+    /* Área de comentários com fundo transparente */
+    #comentarios-area {
+      margin-top: 40px;
+      padding: 20px;
+      background: rgba(255,255,255,0.7);
+      border-radius: 12px;
+      max-width: 90%;
+      margin-left: auto;
+      margin-right: auto;
+      box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+    }
+    input, button {
+      padding: 12px;
+      margin: 8px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      width: 90%;
+      max-width: 400px;
+      font-size: 1em;
+    }
+    button {
+      background-color: #d81b60;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+      border: none;
+    }
+    button:hover {
+      background-color: #ad1457;
+    }
+    #comentarios {
+      margin-top: 20px;
+      text-align: left;
+    }
+    .comentario {
+      background: rgba(255,255,255,0.85);
+      border: 2px solid #f48fb1;
+      padding: 15px;
+      margin: 10px 0;
+      border-radius: 10px;
+      box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+      font-size: 1em;
+    }
+    /* Botões musicais */
+    .musica-btn {
+      margin: 10px;
+      background-color: #ffeb3b;
+      color: #333;
+      font-weight: bold;
+      border-radius: 12px;
+      padding: 12px 25px;
+      cursor: pointer;
+      transition: 0.3s;
+      font-size: 1.1em;
+      display: inline-block;
+    }
+    .musica-btn:hover {
+      background-color: #fdd835;
+    }
+    @media (max-width: 768px) {
+      h1 { font-size: 1.8em; }
+      #mensagem-especial { font-size: 1em; }
+      #cronometro { font-size: 1.1em; padding: 10px; }
+      .comentario { font-size: 0.95em; }
+      input, button { width: 95%; }
+    }
+    @media (max-width: 480px) {
+      h1 { font-size: 1.5em; }
+      #mensagem-especial { font-size: 0.9em; }
+      #cronometro { font-size: 1em; }
+      .comentario { font-size: 0.9em; }
+      input, button { width: 100%; }
+    }
+  </style>
+
+  <meta charset="UTF-8"> <title>Feliz Aniversário!</title> <!-- Favicon --> <link rel="icon" type="image/png" href="https://ae01.alicdn.com/kf/S69847c1f1b6246afa987dd8cd9d5635f7.jpg"> <!-- Importando a fonte Cooper Black --> <link href="https://fonts.cdnfonts.com/css/cooper-black" rel="stylesheet"> <style> body { font-family: 'Cooper Black', 'Comic Sans MS', Arial, sans-serif; text-align: center; padding: 20px; color: #333; margin: 0; background-image: url('https://ae01.alicdn.com/kf/S69847c1f1b6246afa987dd8cd9d5635f7.jpg'); background-size: 200px; background-repeat: repeat; background-position: center; background-attachment: fixed; } /* o restante do seu CSS continua igual */ </style>
+</head>
+<body>
+  <h1>🎂🎂🎂🎉🎆🎇🎁🎊🎂🎂🎂</h1>
+
+  <!-- Mensagem especial -->
+  <div id="mensagem-especial">
+    <p>Meu amor, feliz aniversário 🎉💖</p>
+    <p>Te amo muito, tá aí um site... você descobriu seu presente no dia 10/02/2026 🎁</p>
+  </div>
+
+  <!-- Botões musicais -->
+  <div>
+    <button class="musica-btn" onclick="abrirMargarida()">🌼 Margarida 🌼</button>
+    <button class="musica-btn" onclick="abrirGirassol()">🌻 Girassol 🌻</button>
+    <button class="musica-btn" onclick="abrirFlor()">🌸 Flor 🇯🇲</button>
+  </div>
+
+  <!-- Cronômetro -->
+  <div id="cronometro"></div>
+
+  <!-- Área de comentários -->
+
+  <h2>Comentários 🎂🎉 (<span id="contador">0</span>)</h2>
+
+  <div id="comentarios-area">
+    <h2>Comentários 🎂🎉</h2>
+    <input id="nome" placeholder="Seu nome">
+    <input id="mensagem" placeholder="Sua mensagem">
+    <button onclick="enviar()">Enviar</button>
+    <div id="comentarios"></div>
+  </div>
+
+  <script>
+    async function carregar() {
+      const res = await fetch("/comentarios");
+      const data = await res.json();
+      document.getElementById("comentarios").innerHTML = data.map(c => {
+        return `<div class="comentario"><b>${c.nome}:</b> ${c.mensagem}</div>`;
+      }).join("");
+    }
+
+    async function enviar() {
+      const nome = document.getElementById("nome").value;
+      const mensagem = document.getElementById("mensagem").value;
+      await fetch("/comentarios", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ nome, mensagem })
+      });
+      carregar();
+    }
+
+    carregar();
+
+    function atualizarCronometro() {
+      const destino = new Date("2026-02-13T00:00:00").getTime();
+      const agora = new Date().getTime();
+      const distancia = destino - agora;
+
+      if (distancia < 0) {
+        document.getElementById("cronometro").innerHTML = "🎉 Chegou o grande dia! 🎂🎆🎇";
+        return;
+      }
+
+      const dias = Math.floor(distancia / (1000 * 60 * 60 * 24));
+      const horas = Math.floor((distancia % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const minutos = Math.floor((distancia % (1000 * 60 * 60)) / (1000 * 60));
+      const segundos = Math.floor((distancia % (1000 * 60)) / 1000);
+
+      document.getElementById("cronometro").innerHTML =
+        `⏳ Faltam ${dias}d ${horas}h ${minutos}m ${segundos}s para 13/02/2026 🎂🎉🎆🎇`;
+    }
+
+    setInterval(atualizarCronometro, 1000);
+
+    // Funções para abrir músicas no Spotify
+    function abrirMargarida() {
+      window.open("https://open.spotify.com/intl-pt/track/5BZsQlgw21vDOAjoqkNgKb?si=2ca2f8986b7f4197", "_blank");
+    }
+    function abrirGirassol() {
+      window.open("https://open.spotify.com/intl-pt/track/7h2nmmoWDi2UpfYKLKWLYB?si=d97ae183f575418c", "_blank");
+    }
+        function abrirFlor() {
+          window.open("https://open.spotify.com/intl-pt/track/2oh9IhwPLdMxtMmyKFZNcj?si=8b1c9e5a0c3f4e7b", "_blank");
+        }
+      </script>
+
+      <script>
+  async function carregar() {
+    const res = await fetch("/comentarios");
+    let data = await res.json();
+
+    // Apaga comentários repetidos (mesmo nome + mesma mensagem, ignorando maiúsculas/minúsculas)
+    const vistos = new Set();
+    const filtrados = [];
+    for (const c of data) {
+      const chave = c.nome.toLowerCase().trim() + "||" + c.mensagem.toLowerCase().trim();
+      if (!vistos.has(chave)) {
+        vistos.add(chave);
+        filtrados.push(c);
+      }
+    }
+
+    // Atualiza contador
+    document.getElementById("contador").innerText = filtrados.length;
+
+    // Renderiza comentários
+    document.getElementById("comentarios").innerHTML = filtrados.map(c => {
+      return `<div class="comentario"><b>${c.nome}:</b> ${c.mensagem}</div>`;
+    }).join("");
+  }
+
+  async function enviar() {
+    const nome = document.getElementById("nome").value;
+    const mensagem = document.getElementById("mensagem").value;
+    await fetch("/comentarios", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ nome, mensagem })
+    });
+    carregar();
+  }
+
+  carregar();
+</script>
+
+    </body>
+    </html>
